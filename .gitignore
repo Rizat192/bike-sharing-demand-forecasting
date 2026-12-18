@@ -1,0 +1,12 @@
+data/
+__pycache__/
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.idx
+*.synctex.gz

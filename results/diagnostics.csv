@@ -1,0 +1,35 @@
+quantity,value
+data: trips in the archives,90024205.0
+data: stations in the archives,2499.0
+data: stations active in every month,1898.0
+data: departures at the selected stations,30791934.0
+data: their share of all departures,0.34204061007814507
+data: station-hours,3508800.0
+data: mean departures per station-hour,8.775630984952121
+data: share of station-hours without departures,0.1586921454628363
+data: share of departures by members,0.8248038268723231
+data: share of departures on electric bikes,0.6590423972719609
+data: stations with a known capacity,187.0
+data: median capacity,57.0
+"data: mean absolute error of the temperature forecast, 2025",1.4485844748858447
+"hourly MAE, LightGBM",2.968998118808495
+hourly MAE if errors were pure Poisson noise,2.089060488921206
+"hourly MAE, 4-week mean",3.611314925799087
+dispersion: mean squared error / forecast,2.036610493143254
+"WAPE of daily station totals, LightGBM",0.13933948745731425
+"failed share, daily LightGBM",0.00824869953024428
+share of its failed trips that no stock could avoid,0.6859178934579658
+share of unavoidable failed trips at the 20 worst stations,0.9601174023309492
+mean peak deficit per station-day,18.175712328767123
+mean peak surplus per station-day,17.630164383561645
+share of station-days with a deficit risk,0.2237945205479452
+share of station-days with a surplus risk,0.2053972602739726
+share of station-days where D or S exceeds capacity,0.0356986301369863
+share of the model's failed trips on those station-days,0.6925795941909377
+"avoidable failed trips per 1000 trips, Mon",4.427468270202323
+"avoidable failed trips per 1000 trips, Tue",3.578874047061744
+"avoidable failed trips per 1000 trips, Wed",2.6170968303091873
+"avoidable failed trips per 1000 trips, Thu",2.7509876986159374
+"avoidable failed trips per 1000 trips, Fri",1.6727180869355833
+"avoidable failed trips per 1000 trips, Sat",1.520046415896801
+"avoidable failed trips per 1000 trips, Sun",1.465583127062796

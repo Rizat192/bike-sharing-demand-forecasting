@@ -1,0 +1,7 @@
+strategy,failed_share
+half capacity at 00:00 and 13:00,0.028849803151802536
+mean of 4 same weekdays,0.008764826654471905
+"LightGBM, afternoon forecast made at 00:00",0.0071241115381082305
+"LightGBM, afternoon forecast made at 13:00",0.006755333921120063
+perfect forecast,0.004700163051844527
+optimal stock (hindsight),0.004569617746190518
