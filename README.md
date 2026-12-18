@@ -1,6 +1,6 @@
 # Bike-sharing demand forecasting to support bicycle redistribution
 
-Diploma work, Astana IT University. Day-ahead forecasts of Citi Bike (New York) demand
+Day-ahead forecasts of Citi Bike (New York) demand
 for the 200 busiest stations, turned into a stock recommendation per station.
 
 Built from 90 million Citi Bike trip records (2024-2025). Setting each station's morning stock
